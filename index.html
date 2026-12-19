@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Day 04 - Text Utility Web</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrapper">
+    <nav class="navbar">
+      <div class="brand">Text Utility</div>
+            <div class="nav-links">
+        <button id="homeTab" class="nav-btn active" type="button">Home</button>
+        <button id="historyTab" class="nav-btn" type="button">History</button>
+        <button id="aboutTab" class="nav-btn" type="button">About</button>
+      </div>
+
+    </nav>
+
+    <!-- Home Section -->
+    <main id="homeSection" class="container">
+      <h1>Text Utility</h1>
+      <p class="subtitle">Convert case, count words, and copy in one click.</p>
+
+      <textarea
+        id="textInput"
+        placeholder="Type or paste your text here..."
+        rows="10"
+      ></textarea>
+
+      <div class="stats" id="stats">
+        Words: 0 | Characters: 0 | Lines: 0
+      </div>
+
+      <div class="buttons">
+        <button id="upperBtn" type="button">UPPER</button>
+        <button id="lowerBtn" type="button">lower</button>
+        <button id="titleBtn" type="button">Title Case</button>
+        <button id="copyBtn" class="secondary" type="button">Copy</button>
+        <button id="resetBtn" class="danger" type="button">Reset</button>
+      </div>
+
+      <p class="status" id="statusMsg"></p>
+    </main>
+    <!-- History Section -->
+    <section id="historySection" class="container hidden">
+      <div class="history-header">
+        <div>
+          <h1>History</h1>
+          <p class="subtitle">Recent text conversions saved in your browser.</p>
+        </div>
+        <button id="clearHistoryBtn" class="danger" type="button">Clear All</button>
+      </div>
+
+      <ul id="historyList" class="history-list"></ul>
+    </section>
+
+    <!-- About Section -->
+    <section id="aboutSection" class="container hidden">
+      <h1>About This Project</h1>
+      <p class="subtitle">Day 04 of the 30-Day Coding Challenge.</p>
+
+      <p class="about-text">
+        This web app ports the Day 03 Tkinter Text Utility desktop tool into a
+        browser-based interface using HTML, CSS, and vanilla JavaScript.
+      </p>
+
+      <ul class="about-list">
+        <li>Live word, character, and line counter</li>
+        <li>Case conversion: UPPER, lower, and Title Case</li>
+        <li>One-click clipboard copy and full state reset</li>
+      </ul>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
